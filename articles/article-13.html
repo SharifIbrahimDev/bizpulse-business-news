@@ -10,33 +10,25 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-shell{max-width:850px;padding-top:48px;padding-bottom:70px}
-    .article-back{display:inline-block;margin-bottom:24px}
-    .article-header{margin-bottom:26px}
-    .article-header h1{font-size:clamp(32px,5vw,50px);line-height:1.13;letter-spacing:-1.8px;color:var(--navy);margin:10px 0 14px}
-    .article-summary{font-size:17px;line-height:1.7;color:var(--muted);max-width:760px;margin:0 0 18px}
-    .article-byline{font-size:11px;color:var(--muted)}
-    .article-hero{width:100%;height:390px;object-fit:cover;border-radius:12px;margin:8px 0 30px}
-    .article-body{max-width:740px;margin:0 auto;font-size:15px;line-height:1.9;color:#374151}
+    .article-shell{max-width:1320px;padding-top:42px;padding-bottom:58px}
+    .article-back{display:none}
+    .article-header{margin-bottom:12px}
+    .article-header h1{font-size:clamp(30px,4vw,46px);line-height:1.16;letter-spacing:-1.4px;color:var(--navy);margin:10px 0 5px}
+    .article-summary{font-size:15px;line-height:1.55;color:#596575;max-width:1000px;margin:0 0 8px}
+    .article-byline{font-size:13px;color:#5f6875;margin:0 0 12px}
+    .article-hero{display:block;width:min(940px,100%);height:360px;object-fit:cover;border-radius:7px;margin:8px auto 22px}
+    .article-body{max-width:940px;margin:0 auto;font-size:14px;line-height:1.75;color:#263244}
     .article-body p{margin:0 0 22px}
     .article-body h2{font-size:23px;line-height:1.3;color:var(--navy);letter-spacing:-.5px;margin:34px 0 10px}
     .article-conclusion{background:var(--soft);border-left:4px solid var(--gold);padding:20px 22px;margin-top:35px;border-radius:0 8px 8px 0}
     .article-conclusion h2{margin-top:0}
     .article-navigation{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:24px;margin-top:42px;font-size:12px;font-weight:700}
     .article-navigation a{color:#a87318}
-    @media(max-width:620px){.article-shell{padding-top:30px}.article-hero{height:230px}.article-summary{font-size:15px}.article-body{font-size:14px}.article-navigation{flex-direction:column}}
+    @media(max-width:620px){.article-shell{padding-top:26px}.article-hero{height:220px}.article-summary{font-size:15px}.article-body{font-size:14px}.article-navigation{flex-direction:column}}
   </style>
 </head>
 <body>
-  <div class="topbar"><div class="container topbar-inner"><span>Business news. Clear perspectives.</span><span>BizPulse — Stay Ahead of Business</span></div></div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="BizPulse home"><span class="brand-mark">B</span><span>Biz<span class="brand-accent">Pulse</span><small>BUSINESS &amp; INSIGHTS</small></span></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="../index.html">Home</a><a href="../index.html#latest">Latest News</a><a href="../index.html#markets">Markets</a><a href="../index.html#technology">Technology</a><a href="../index.html#entrepreneurship">Entrepreneurship</a>
-      </nav>
-    </div>
-  </header>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="../index.html" aria-label="BizPulse homepage"><img src="../images/bizpulse-logo.svg" alt="BizPulse — Grow Your Business"></a><nav class="main-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../index.html#about">About BizPulse</a><a href="../index.html#services">Services</a><a class="active" href="../index.html#latest">News</a><a href="../index.html#contact">Contact</a></nav></div></header>
   <main class="container article-shell">
     <a class="text-link article-back" href="../index.html">← Back to homepage</a>
     <article>
@@ -75,12 +67,6 @@
       <a href="article-14.html">Next article →</a>
     </nav>
   </main>
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="../index.html"><span class="brand-mark">B</span><span>Biz<span class="brand-accent">Pulse</span><small>BUSINESS &amp; INSIGHTS</small></span></a>
-      <p>Independent perspectives on the business world.</p>
-      <span>© 2026 BizPulse · Group 3 Project</span>
-    </div>
-  </footer>
+<footer class="site-footer"><div class="container footer-inner"><a class="footer-logo" href="../index.html"><img src="../images/bizpulse-logo.svg" alt="BizPulse"></a><div><h3>Contact</h3><p>Email: hello@bizpulse.ng</p><p>Phone: +234 801 234 5678</p><p>Kaduna, Nigeria</p></div><p class="copyright">© 2026 BizPulse. All rights reserved. · Privacy Policy · Terms of Service</p></div></footer>
 </body>
 </html>

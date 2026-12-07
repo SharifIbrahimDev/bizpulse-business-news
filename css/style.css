@@ -16,3 +16,6 @@
 .article-navigation{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:24px;margin-top:42px;font-size:12px;font-weight:700}
 .article-navigation a{color:#a87318}
 @media(max-width:620px){.article-shell{padding-top:26px}.article-hero{height:220px}.article-summary{font-size:15px}.article-body{font-size:14px}.article-navigation{flex-direction:column}}
+
+/* Image credits page */
+.credits-list{padding-left:22px;margin:24px 0}.credits-list li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px}.credits-list a,.credits-note a{color:#a87318;font-weight:700}.credits-note{margin-top:28px}@media(max-width:620px){.credits-list li{align-items:flex-start;flex-direction:column;gap:4px}}
